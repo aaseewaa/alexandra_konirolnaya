@@ -1,0 +1,35 @@
+.page { 
+    max-width: 960px; 
+    margin: 20px auto; 
+    padding: 0 12px; 
+}
+.toolbar { 
+    display: flex; 
+    align-items: center; 
+    gap: 8px; 
+    margin: 12px 0 16px; 
+}
+.toolbar__label { 
+    color: black; 
+}
+.select { 
+    padding: 6px 10px; 
+    border: 1px solid #cfcfcf; 
+    border-radius: 8px; 
+}
+.grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); 
+    gap: 12px; 
+}
+.loading, .error, .no-pets { 
+    margin-top: 12px; 
+}
+.pets-list { 
+    margin-top: 8px; 
+}
+h1{
+    text-align: center;
+    font-size: 28px; 
+
+}

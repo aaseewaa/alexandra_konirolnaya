@@ -1,0 +1,48 @@
+.pet-card { 
+    border: 1px solid #e4e4e4; 
+    border-radius: 10px; 
+    padding: 12px; 
+    background: #f7bfbf; 
+}
+.pet-card__row { 
+    display: flex; 
+    justify-content: space-between; 
+    gap: 10px; 
+    margin-bottom: 6px; 
+}
+.pet-card__name { 
+    font-weight: 700; 
+}
+.pet-card__type { 
+    color: #555; 
+}
+.pet-card__hunger { 
+    color: black; 
+    margin-bottom: 8px;
+}
+.pet-card__actions { 
+    display: flex; 
+    gap: 8px; 
+}
+.btn { 
+    padding: 8px 12px; 
+    border: 1px solid #d0d0d0; 
+    background: hotpink; 
+    border-radius: 8px; 
+    cursor: pointer; 
+}
+.btn--link { 
+    background: plum; 
+    border-color: pink; 
+}
+.pet-img {
+    width: 100%;
+	height: 180px;           
+	border-radius: 10px;
+	overflow: hidden;           
+	margin-bottom: 10px;
+	background-color: #f7f7f7;  
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
